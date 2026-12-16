@@ -91,6 +91,7 @@ TRACKED = {
     "africas_talking": "atalk://user@apikey/33333333333/+44444444444",
     "aprs": "aprs://DF1ABC:12345@DF1DEF/DF1GHI",
     "bark": "bark://192.168.0.6:8081/device_key",
+    "blipr": "blipr://localhost/topic0001/topic9999",
     "brevo": "brevo://abcd:user@example.com/test@example.ca",
     "bulksms": "bulksms://aaaaa:bbbbbbbbbb@123/33333333333/abcd/",
     "bulkvs": "bulkvs://uuuuuuuuuu:pppppppppp@1111111111/15551234567",

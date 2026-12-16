@@ -309,6 +309,13 @@ FLEET = (
         {},
     ),
     (
+        "blipr",
+        "blipr://localhost/topic0001/topic9999",
+        "topic0001",
+        "topic9999",
+        {},
+    ),
+    (
         "threema",
         f"threema://*GATEWAY@{TOKEN}/user0001/user9999",
         "user0001",

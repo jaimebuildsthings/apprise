@@ -63,7 +63,7 @@ notification services. It supports sending alerts to platforms such as: \
 \
 `46elks`, `800.com`, `AfricasTalking`, `Amazon Chime`, `Apprise API`, \
 `APRS`, \
-`AWS SES`, `AWS SNS`, `Bark`, `Blink(1)`, `BlueSky`, `Brevo`, \
+`AWS SES`, `AWS SNS`, `Bark`, `Blink(1)`, `Blipr`, `BlueSky`, `Brevo`, \
 `Burst SMS`, `BulkSMS`, `BulkVS`, \
 `Chanify`, `Clickatell`, `ClickSend`, `DAPNET`, `Delta Chat`, \
 `DingTalk`, `Discord`, \
